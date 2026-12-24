@@ -1,6 +1,9 @@
 # Dispatch Hub
 
-Multi-tenant notification / webhook dispatcher take-home.
+Multi-tenant notification / webhook dispatcher: Spring Boot API, Angular UI, Postgres outbox, JWT auth, and SSRF allowlists.
+
+[![CI](https://github.com/LordKay-sudo/dispatch-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/LordKay-sudo/dispatch-hub/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ## Stack
 
@@ -169,3 +172,7 @@ Checklist for reviewers:
 - [x] Architecture + decision docs
 
 To run a local demo after clone: `docker compose up --build`, open http://localhost:8080, log in as `admin.acme` / `password` / tenant `acme`, create a destination pointing at `http://webhook-echo:5678/`, submit an event, watch job attempts, optionally call AI summary.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
